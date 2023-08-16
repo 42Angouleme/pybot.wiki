@@ -1,0 +1,1 @@
+info about module_camera 
